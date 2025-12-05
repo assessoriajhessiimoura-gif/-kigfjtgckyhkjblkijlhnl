@@ -1,0 +1,7 @@
+body { font-family: Arial; background:#C9A7EC; color:#2E2E2E; margin:0; }
+header { background:#5A0B3A; color:white; padding:20px; display:flex; justify-content:space-between; align-items:center; }
+.btn { background:#8758B5; color:white; padding:10px 20px; text-decoration:none; border-radius:5px; }
+section { padding:20px; }
+.galeria .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px; }
+.card { background:#E6D5F7; padding:20px; border-radius:10px; animation:swing 1s ease; }
+@keyframes swing { 0%{transform:rotate(2deg);} 50%{transform:rotate(-2deg);} 100%{transform:rotate(0);} }
